@@ -1,6 +1,11 @@
 Hey, nice to see you here!
 
-# how to use Mirall0x? 
+# how to use Mirall0x?
+For a tutorial, check this video: 
+
+
+[<img src="https://cdn.loom.com/sessions/thumbnails/1d4af7c2cdb64cc7bae0de4f8ae494dc-with-play.gif">](https://www.loom.com/share/1d4af7c2cdb64cc7bae0de4f8ae494dc)
+ 
 ### THE CSV FILE
 Your cvs must have at least the columns explained below, ‘None’ values are accepted in all of them. Notice thatMirall0x is case sensitive, so don’t use capital letters on the column names:  
 
