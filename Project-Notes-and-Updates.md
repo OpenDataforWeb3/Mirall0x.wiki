@@ -1,0 +1,1 @@
+12/09/2023 - [FTC Berlin house Notes](https://github.com/OpenDataforWeb3/Mirall0x/wiki/Notes-on-the-first-week-of-FTC-Berlin-House) 
