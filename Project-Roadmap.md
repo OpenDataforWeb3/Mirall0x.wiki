@@ -1,1 +1,1 @@
-Project Roadmap on creation
+To keep following the project development please visit the oficial board with the [Project Roadmap](https://miro.com/app/board/uXjVM102fu8=/?moveToWidget=3458764559552966951&cot=14) 
